@@ -6,7 +6,7 @@ const USER = process.argv[2] || 'enzoplens';
 const W = 640;
 const C = { bg: '#0b0c11', ink: '#e8e6f2', soft: '#a5a7b4', dim: '#4d5164', accent: '#a78bfa', bright: '#f0e8ff' };
 // Fixed color per language, so it doesn't change when the ranking does.
-const COLORS = { Python: '#9085e9', CSS: '#199e70', JavaScript: '#3987e5', HTML: '#d55181', TypeScript: '#c98500' };
+const COLORS = { Python: '#9085e9', CSS: '#3987e5', JavaScript: '#199e70', HTML: '#d55181', TypeScript: '#c98500' };
 // Group project whose code was written by teammates, so it isn't counted as mine.
 const SKIP = ['Pi4Es2024Time4'];
 // Edit this list to change the "stack" panel.
