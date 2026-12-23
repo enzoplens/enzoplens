@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 234" role="img" aria-label="stack" font-family="ui-monospace,'Cascadia Code',Consolas,Menlo,monospace">
+<style></style>
+<rect width="640" height="234" rx="14" fill="#0b0c11"/>
+<text x="28" y="40" font-size="20" font-weight="600" fill="#a78bfa">stack</text>
+
+<text x="28" y="80" font-size="16" fill="#a78bfa">languages</text>
+<path d="M178 75h0M169 75h0M160 75h0M151 75h0M142 75h0M133 75h0" fill="none" stroke="#4d5164" stroke-width="2.6" stroke-linecap="round"/>
+<text x="196" y="80" font-size="16" fill="#e8e6f2">Python<tspan fill="#4d5164"> / </tspan>TypeScript<tspan fill="#4d5164"> / </tspan>JavaScript<tspan fill="#4d5164"> / </tspan>Java</text>
+<text x="28" y="112" font-size="16" fill="#a78bfa">web</text>
+<path d="M178 107h0M169 107h0M160 107h0M151 107h0M142 107h0M133 107h0M124 107h0M115 107h0M106 107h0M97 107h0M88 107h0M79 107h0" fill="none" stroke="#4d5164" stroke-width="2.6" stroke-linecap="round"/>
+<text x="196" y="112" font-size="16" fill="#e8e6f2">React<tspan fill="#4d5164"> / </tspan>Next.js<tspan fill="#4d5164"> / </tspan>Node.js<tspan fill="#4d5164"> / </tspan>FastAPI</text>
+<text x="28" y="144" font-size="16" fill="#a78bfa">data &#38; ai</text>
+<path d="M178 139h0M169 139h0M160 139h0M151 139h0M142 139h0M133 139h0" fill="none" stroke="#4d5164" stroke-width="2.6" stroke-linecap="round"/>
+<text x="196" y="144" font-size="16" fill="#e8e6f2">scikit-learn<tspan fill="#4d5164"> / </tspan>pandas<tspan fill="#4d5164"> / </tspan>LLM APIs</text>
+<text x="28" y="176" font-size="16" fill="#a78bfa">databases</text>
+<path d="M178 171h0M169 171h0M160 171h0M151 171h0M142 171h0M133 171h0" fill="none" stroke="#4d5164" stroke-width="2.6" stroke-linecap="round"/>
+<text x="196" y="176" font-size="16" fill="#e8e6f2">MongoDB<tspan fill="#4d5164"> / </tspan>SQLite</text>
+<text x="28" y="208" font-size="16" fill="#a78bfa">tools</text>
+<path d="M178 203h0M169 203h0M160 203h0M151 203h0M142 203h0M133 203h0M124 203h0M115 203h0M106 203h0M97 203h0" fill="none" stroke="#4d5164" stroke-width="2.6" stroke-linecap="round"/>
+<text x="196" y="208" font-size="16" fill="#e8e6f2">Git<tspan fill="#4d5164"> / </tspan>GitHub Actions<tspan fill="#4d5164"> / </tspan>Playwright</text>
+</svg>

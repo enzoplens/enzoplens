@@ -1,73 +1,9 @@
-<p align="center">
-  🎓 Engenharia de Software • PUC-Campinas <br>
-  💻 Desenvolvedor Full Stack
-</p>
+<img width="100%" src="assets/cover.svg" alt="Enzo Plens, Full Stack developer and Software Engineering student at PUC-Campinas. A street at night, drawn in dots of light."/>
 
----
+I build web apps, automations and small tools with Python and TypeScript. Right now I'm digging deeper into machine learning and data science.
 
-## Sobre Mim
+<img width="100%" src="assets/stack.svg" alt="Stack. Languages: Python, TypeScript, JavaScript, Java. Web: React, Next.js, Node.js, FastAPI. Data and AI: scikit-learn, pandas, LLM APIs. Databases: MongoDB, SQLite. Tools: Git, GitHub Actions, Playwright."/>
 
-Sou estudante de Engenharia de Software na PUC-Campinas e apaixonado por tecnologia, desenvolvimento de software e inteligência artificial.
+<img width="100%" src="assets/languages.svg" alt="Most used languages in my public repositories"/>
 
-Gosto de transformar ideias em projetos reais, desde aplicações web até ferramentas baseadas em IA. Estou sempre buscando aprender novas tecnologias, desenvolver soluções criativas e evoluir minhas habilidades como desenvolvedor.
-
-Atualmente tenho interesse em:
-
-- Inteligência Artificial e Machine Learning
-- Ciência de Dados
-- Engenharia de Software
-- Arquitetura e desenvolvimento de sistemas
-
----
-
-## Tecnologias
-
-**Linguagens**
-
-<p>
-  <img height="35" src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
-</p>
-
-**Frameworks e Ferramentas**
-
-<p>
-  <img height="35" src="https://skillicons.dev/icons?i=react,nodejs,mysql,mongodb,git,github,vscode" />
-</p>
-
-**Inteligência Artificial & Dados**
-
-<p>
-  <img height="35" src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
-
----
-
-## Estatísticas GitHub
-
-<div align="center">
-
-<img height="150em" src="https://github-readme-stats.vercel.app/api?username=enzoplens&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enzoplens&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## Contribuições
-
-<div align="center">
-
-<img height="150em" src="https://streak-stats.demolab.com?user=enzoplens&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## Gráfico de Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=enzoplens&theme=tokyo-night&hide_border=true"/>
-
-</div>
+<img width="100%" src="assets/activity.svg" alt="My GitHub contributions over the last 12 months"/>
