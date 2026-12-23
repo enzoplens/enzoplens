@@ -2,7 +2,9 @@
 
 I build web apps, automations and small tools with Python and TypeScript. Right now I'm digging deeper into machine learning and data science.
 
-### [Touge](https://github.com/enzoplens/touge)
+### Latest project: [Touge](https://github.com/enzoplens/touge)
+
+I wanted to see what an AI is thinking while it drifts, so I built a game around it.
 
 <a href="https://enzoplens.github.io/touge/"><img width="100%" src="assets/touge.jpg" alt="Touge. A car drifts through a hairpin at night while its neural network is drawn beside it: 17 sensors, 16 neurons and 4 commands."/></a>
 
